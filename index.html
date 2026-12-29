@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Call Center System Demo</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P9J78GPTT6"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-P9J78GPTT6');</script>
+<link rel="stylesheet" href="./css/style.css?v=2">
+</head>
+<body>
+<header class="header"><button id="menuBtn" class="menu-toggle" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">☰</button><h1 class="logo"><span id="companyName">CallCenter</span><span class="logo-accent">Demo</span></h1><nav class="header-nav" id="authNav"></nav></header>
+<aside id="sidebar" class="sidebar" aria-label="Main navigation"><nav><ul>
+<li><a href="#/dashboard" data-route="dashboard">Dashboard</a></li>
+<li><a href="#/customers" data-route="customers">Customers</a></li>
+<li><a href="#/agents" data-route="agents">Agents</a></li>
+<li><a href="#/tickets" data-route="tickets">Tickets</a></li>
+<li><a href="#/audit" data-route="audit">Audit Log</a></li>
+<li><a href="#/settings" data-route="settings">Settings</a></li></ul><hr><ul>
+<li><a href="#/about" data-route="about">About</a></li>
+<li><a href="#/features" data-route="features">Features</a></li>
+<li><a href="#/services" data-route="services">Services</a></li>
+<li><a href="#/contact" data-route="contact">Contact Us</a></li>
+<li><a href="#/pricing" data-route="pricing">Pricing</a></li></ul>
+<p class="demo-note">Demo data — stored only in this browser (localStorage).</p></nav></aside>
+<main id="app" class="main" tabindex="-1"></main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div><div id="modal-root"></div>
+<script src="./js/data.js?v=2"></script>
+<script src="./js/app.js?v=2"></script>
+</body>
+</html>
